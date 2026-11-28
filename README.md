@@ -1,49 +1,43 @@
-<h1><img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="30"/> Hey! Nice to see you. 👋 </h1>
-
-
-<p>Glad to see you here! </br> <b>I'm Mohamed</b>  <img src="https://img.icons8.com/?size=512&id=U2rfVevdGDVK&format=png" width="20"/>, a full-stack developer with a passion for creating digital wonders. My journey began in college, where I delved into the world of Code. Fast forward to today, and I'm proud to be a part of one of the leading tech companies in my area. But the learning never stops – I'm constantly expanding my horizons.  
-<h3>Things I code with</h3>
-<p>
-  <img alt="Static Badge" src="https://img.shields.io/badge/HTML_5-blue">
- <img alt="Static Badge" src="https://img.shields.io/badge/CSS_3-blue">
- <img alt="Static Badge" src="https://img.shields.io/badge/SCSS-pink">
- <img alt="Static Badge" src="https://img.shields.io/badge/JavaScript-yellow">
-  <img alt="Static Badge" src="https://img.shields.io/badge/ES6-yellow">
- <img alt="Static Badge" src="https://img.shields.io/badge/BOOTSTRAP-blue">
- <img alt="Static Badge" src="https://img.shields.io/badge/NODE_JS-yellow">
- <img alt="Static Badge" src="https://img.shields.io/badge/EXPRESS_JS-white">
- <img alt="Static Badge" src="https://img.shields.io/badge/REACT_JS-blue">
- <img alt="Static Badge" src="https://img.shields.io/badge/VUE_3_JS-green">
-  <br />
- <img alt="Static Badge" src="https://img.shields.io/badge/NPM-orange">
- <img alt="Static Badge" src="https://img.shields.io/badge/PINIA-YELLOW">
- <img alt="Static Badge" src="https://img.shields.io/badge/VITE-PINK">
- <img alt="Static Badge" src="https://img.shields.io/badge/PHP-purple">
- <img alt="Static Badge" src="https://img.shields.io/badge/LARAVEL-red">
- <img alt="Static Badge" src="https://img.shields.io/badge/SYMFONY-white">
- <img alt="Static Badge" src="https://img.shields.io/badge/SQL-WHITE">
- <img alt="Static Badge" src="https://img.shields.io/badge/NO_SQL-white">
- <img alt="Static Badge" src="https://img.shields.io/badge/MONGODB-white">
- <img alt="Static Badge" src="https://img.shields.io/badge/MYSQL-blue">
- <img alt="Static Badge" src="https://img.shields.io/badge/FLUTTER-white">
-</p>
-  <br />
-  <small>
-    And more , My skills are like a constantly growing garden, setting me apart and making me truly <b>unique</b>...
-  </small>
-<h1>Let work </h1>
-<p>
-  But my skills are just one part of the equation. What truly excites me is the prospect of collaborating with talented individuals like you.
-</p> 
-<p>
-  If you're seeking a dedicated team player who thrives in a collaborative environment, I'm here and eager to contribute. Let's harness our collective skills to create software 
-  solutions that leave a mark.
+<p align="center">
+<picture><img src="./art/hero.svg" width="100%" alt="Mohamed Taoufik Marsou, designer and developer. The work is the portrait."></picture>
 </p>
 
-<p>
-  If you're ready to embark on a journey of innovation and development, don't hesitate to reach out to me at <b>marsoumtm@gmail.com</b>. Together, we can turn ideas into reality,   
-  navigate challenges, and build something remarkable.
-  Here's to the exciting road ahead – let's make technology work for us and shape the future together! 👨‍💻🚀
+<p align="center">
+<picture><img src="./art/strip.svg" width="100%" alt="Web design, SEO, Mobile friendly, Dashboards, Secure apps, Online stores"></picture>
 </p>
 
+<p align="center">
+<picture><img src="./art/orbit.svg" width="100%" alt="Selected work: Altio, Theo Hartley Bus Tours, Halfway and a habit tracker, orbiting the logo."></picture>
+</p>
 
+<p align="center">
+<a href="https://altio-agency-v1-1.vercel.app"><img src="./art/card-altio.svg" width="49%" alt="Altio ↗. My agency website with a content dashboard and search-ready pages."></a>
+<picture><img src="./art/card-theo.svg" width="49%" alt="Theo Hartley. Bus tour seat booking, a photo shop and an owner dashboard."></picture>
+</p>
+
+<p align="center">
+<picture><img src="./art/card-halfway.svg" width="49%" alt="Halfway. Café site with ordering, a live order board, table bookings and QR tables."></picture>
+<picture><img src="./art/card-habit.svg" width="49%" alt="Habit tracker. A habit app for the long run, with no guilt after a rough patch."></picture>
+</p>
+
+<p align="center">
+<picture><img src="./art/phases.svg" width="100%" alt="How I work: listen first, show early, build it well, stay close after launch."></picture>
+</p>
+
+<p align="center">
+<picture><img src="./art/tools.svg" width="100%" alt="Tools: Design: Figma, Design systems, Motion. Front end: Next.js, React, TypeScript, Vue, SCSS. Back end: Laravel, PHP, .NET, Express, Prisma, SQL. Quality: Playwright, Vitest, SEO, Accessibility"></picture>
+</p>
+
+<p align="center">
+<picture><img src="./art/now.svg" width="100%" alt="On my desk: a habit app built to still matter a year from now. Based in Tangier, Morocco."></picture>
+</p>
+
+<p align="center">
+<picture><img src="./art/footer.svg" width="100%" alt="Got an idea that keeps you up?"></picture>
+</p>
+
+<p align="center">
+<a href="mailto:marsoumtm@gmail.com"><img src="./art/btn-email.svg" width="154" alt="Tell me about it"></a>
+<a href="https://www.linkedin.com/in/mohammed-marsou-0b8b1a247"><img src="./art/btn-linkedin.svg" width="108" alt="LinkedIn"></a>
+<a href="https://www.instagram.com/mohamed_taoufik_marsou"><img src="./art/btn-instagram.svg" width="112" alt="Instagram"></a>
+</p>
